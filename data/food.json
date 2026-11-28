@@ -1,21 +1,11 @@
 {
-  "fetched_at_utc": "2026-11-28T19:17:26+00:00",
+  "fetched_at_utc": "2026-11-28T20:55:28+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 485
   },
   "foods_tried": [
-    {
-      "name": "sweet potato",
-      "source": "curated",
-      "times_tried": 3,
-      "first_tried_local": "2026-04-02T12:35:14-07:00",
-      "last_tried_local": "2026-04-29T12:29:15-07:00",
-      "reactions": [
-        "MEH"
-      ]
-    },
     {
       "name": "egg",
       "source": "curated",
@@ -84,6 +74,16 @@
       "last_tried_local": "2026-06-19T08:10:23-07:00",
       "reactions": [
         "LOVED",
+        "MEH"
+      ]
+    },
+    {
+      "name": "sweet potato",
+      "source": "curated",
+      "times_tried": 2,
+      "first_tried_local": "2026-04-22T11:30:51-07:00",
+      "last_tried_local": "2026-04-29T12:29:15-07:00",
+      "reactions": [
         "MEH"
       ]
     },
