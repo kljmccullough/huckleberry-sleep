@@ -1,31 +1,11 @@
 {
-  "fetched_at_utc": "2026-11-30T05:03:14+00:00",
+  "fetched_at_utc": "2026-11-30T17:44:52+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 487
   },
   "foods_tried": [
-    {
-      "name": "egg",
-      "source": "curated",
-      "times_tried": 11,
-      "first_tried_local": "2026-04-04T09:33:01.221000-07:00",
-      "last_tried_local": "2026-09-12T16:27:07.610000-07:00",
-      "reactions": [
-        "LOVED"
-      ]
-    },
-    {
-      "name": "waffle",
-      "source": "curated",
-      "times_tried": 8,
-      "first_tried_local": "2026-04-04T09:33:01.221000-07:00",
-      "last_tried_local": "2026-08-21T08:03:20.782000-07:00",
-      "reactions": [
-        "LOVED"
-      ]
-    },
     {
       "name": "banana",
       "source": "curated",
@@ -246,6 +226,16 @@
       ]
     },
     {
+      "name": "egg",
+      "source": "curated",
+      "times_tried": 10,
+      "first_tried_local": "2026-05-17T09:00:12-07:00",
+      "last_tried_local": "2026-09-12T16:27:07.610000-07:00",
+      "reactions": [
+        "LOVED"
+      ]
+    },
+    {
       "name": "mushroom",
       "source": "curated",
       "times_tried": 1,
@@ -302,6 +292,16 @@
       "reactions": [
         "LOVED",
         "MEH"
+      ]
+    },
+    {
+      "name": "waffle",
+      "source": "curated",
+      "times_tried": 7,
+      "first_tried_local": "2026-05-25T09:30:03-07:00",
+      "last_tried_local": "2026-08-21T08:03:20.782000-07:00",
+      "reactions": [
+        "LOVED"
       ]
     },
     {
