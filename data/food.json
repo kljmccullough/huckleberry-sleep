@@ -1,19 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-03T15:52:20+00:00",
+  "fetched_at_utc": "2026-12-03T22:07:04+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 490
   },
   "foods_tried": [
-    {
-      "name": "greek yogurt",
-      "source": "curated",
-      "times_tried": 1,
-      "first_tried_local": "2026-04-07T12:22:07-07:00",
-      "last_tried_local": "2026-04-07T12:22:07-07:00",
-      "reactions": []
-    },
     {
       "name": "peanut",
       "source": "curated",
@@ -967,7 +959,7 @@
       ]
     }
   ],
-  "foods_tried_count": 99,
+  "foods_tried_count": 98,
   "food_catalog": [
     {
       "name": "avocado",
@@ -1107,7 +1099,7 @@
       "categories": [
         "dairy"
       ],
-      "already_tried": true
+      "already_tried": false
     },
     {
       "name": "yoghurt",
