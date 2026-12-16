@@ -1,29 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-16T12:58:36+00:00",
+  "fetched_at_utc": "2026-12-16T21:30:27+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 503
   },
   "foods_tried": [
-    {
-      "name": "oatmeal",
-      "source": "curated",
-      "times_tried": 3,
-      "first_tried_local": "2026-04-20T11:45:16-07:00",
-      "last_tried_local": "2026-08-13T14:53:37.806000-07:00",
-      "reactions": [
-        "LOVED"
-      ]
-    },
-    {
-      "name": "peanut",
-      "source": "curated",
-      "times_tried": 1,
-      "first_tried_local": "2026-04-20T11:45:16-07:00",
-      "last_tried_local": "2026-04-20T11:45:16-07:00",
-      "reactions": []
-    },
     {
       "name": "peach",
       "source": "curated",
@@ -73,6 +55,16 @@
       "last_tried_local": "2026-04-28T11:47:53-07:00",
       "reactions": [
         "MEH"
+      ]
+    },
+    {
+      "name": "oatmeal",
+      "source": "curated",
+      "times_tried": 2,
+      "first_tried_local": "2026-05-01T12:40:53-07:00",
+      "last_tried_local": "2026-08-13T14:53:37.806000-07:00",
+      "reactions": [
+        "LOVED"
       ]
     },
     {
@@ -957,7 +949,7 @@
       ]
     }
   ],
-  "foods_tried_count": 98,
+  "foods_tried_count": 97,
   "food_catalog": [
     {
       "name": "avocado",
@@ -1345,7 +1337,7 @@
       "categories": [
         "legume"
       ],
-      "already_tried": true
+      "already_tried": false
     },
     {
       "name": "beef",
