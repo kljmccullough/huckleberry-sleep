@@ -1,22 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-17T15:29:14+00:00",
+  "fetched_at_utc": "2026-12-17T18:26:34+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 504
   },
   "foods_tried": [
-    {
-      "name": "peach",
-      "source": "curated",
-      "times_tried": 2,
-      "first_tried_local": "2026-04-21T10:50:27-07:00",
-      "last_tried_local": "2026-06-19T08:10:23-07:00",
-      "reactions": [
-        "LOVED",
-        "MEH"
-      ]
-    },
     {
       "name": "sweet potato",
       "source": "curated",
@@ -390,6 +379,16 @@
       "times_tried": 5,
       "first_tried_local": "2026-06-18T12:22:09-07:00",
       "last_tried_local": "2026-08-11T16:40:33-07:00",
+      "reactions": [
+        "LOVED"
+      ]
+    },
+    {
+      "name": "peach",
+      "source": "curated",
+      "times_tried": 1,
+      "first_tried_local": "2026-06-19T08:10:23-07:00",
+      "last_tried_local": "2026-06-19T08:10:23-07:00",
       "reactions": [
         "LOVED"
       ]
