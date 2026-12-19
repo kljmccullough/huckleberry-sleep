@@ -1,21 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-19T17:38:23+00:00",
+  "fetched_at_utc": "2026-12-19T19:25:45+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 506
   },
   "foods_tried": [
-    {
-      "name": "carrot",
-      "source": "curated",
-      "times_tried": 4,
-      "first_tried_local": "2026-04-23T12:10:09-07:00",
-      "last_tried_local": "2026-09-15T12:19:04.088000-07:00",
-      "reactions": [
-        "MEH"
-      ]
-    },
     {
       "name": "kiwi",
       "source": "curated",
@@ -809,6 +799,14 @@
       "times_tried": 1,
       "first_tried_local": "2026-08-23T13:07:24-07:00",
       "last_tried_local": "2026-08-23T13:07:24-07:00",
+      "reactions": []
+    },
+    {
+      "name": "carrot",
+      "source": "curated",
+      "times_tried": 3,
+      "first_tried_local": "2026-08-24T14:42:43.408000-07:00",
+      "last_tried_local": "2026-09-15T12:19:04.088000-07:00",
       "reactions": []
     },
     {
