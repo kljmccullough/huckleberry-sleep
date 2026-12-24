@@ -1,21 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-24T15:59:44+00:00",
+  "fetched_at_utc": "2026-12-24T19:31:12+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 511
   },
   "foods_tried": [
-    {
-      "name": "raspberry",
-      "source": "curated",
-      "times_tried": 1,
-      "first_tried_local": "2026-04-28T11:47:53-07:00",
-      "last_tried_local": "2026-04-28T11:47:53-07:00",
-      "reactions": [
-        "MEH"
-      ]
-    },
     {
       "name": "sweet potato",
       "source": "curated",
@@ -936,7 +926,7 @@
       ]
     }
   ],
-  "foods_tried_count": 96,
+  "foods_tried_count": 95,
   "food_catalog": [
     {
       "name": "avocado",
@@ -1480,7 +1470,7 @@
       "categories": [
         "fruit"
       ],
-      "already_tried": true
+      "already_tried": false
     },
     {
       "name": "cauliflower",
