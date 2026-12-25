@@ -1,21 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-25T19:19:32+00:00",
+  "fetched_at_utc": "2026-12-25T21:44:40+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 512
   },
   "foods_tried": [
-    {
-      "name": "sweet potato",
-      "source": "curated",
-      "times_tried": 1,
-      "first_tried_local": "2026-04-29T12:29:15-07:00",
-      "last_tried_local": "2026-04-29T12:29:15-07:00",
-      "reactions": [
-        "MEH"
-      ]
-    },
     {
       "name": "oatmeal",
       "source": "curated",
@@ -926,7 +916,7 @@
       ]
     }
   ],
-  "foods_tried_count": 95,
+  "foods_tried_count": 94,
   "food_catalog": [
     {
       "name": "avocado",
@@ -976,7 +966,7 @@
       "categories": [
         "vegetable"
       ],
-      "already_tried": true
+      "already_tried": false
     },
     {
       "name": "oatmeal",
