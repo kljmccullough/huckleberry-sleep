@@ -1,21 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-27T18:28:42+00:00",
+  "fetched_at_utc": "2026-12-27T21:40:36+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 514
   },
   "foods_tried": [
-    {
-      "name": "oatmeal",
-      "source": "curated",
-      "times_tried": 2,
-      "first_tried_local": "2026-05-01T12:40:53-07:00",
-      "last_tried_local": "2026-08-13T14:53:37.806000-07:00",
-      "reactions": [
-        "LOVED"
-      ]
-    },
     {
       "name": "pork",
       "source": "curated",
@@ -717,6 +707,16 @@
       "times_tried": 1,
       "first_tried_local": "2026-08-11T16:40:33-07:00",
       "last_tried_local": "2026-08-11T16:40:33-07:00",
+      "reactions": [
+        "LOVED"
+      ]
+    },
+    {
+      "name": "oatmeal",
+      "source": "curated",
+      "times_tried": 1,
+      "first_tried_local": "2026-08-13T14:53:37.806000-07:00",
+      "last_tried_local": "2026-08-13T14:53:37.806000-07:00",
       "reactions": [
         "LOVED"
       ]
