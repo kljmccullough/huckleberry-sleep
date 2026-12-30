@@ -1,33 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-30T20:15:10+00:00",
+  "fetched_at_utc": "2026-12-30T20:29:30+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 517
   },
   "foods_tried": [
-    {
-      "name": "pork",
-      "source": "curated",
-      "times_tried": 25,
-      "first_tried_local": "2026-05-04T13:27:22.296000-07:00",
-      "last_tried_local": "2026-09-17T15:15:13-07:00",
-      "reactions": [
-        "LOVED",
-        "MEH"
-      ]
-    },
-    {
-      "name": "scrambled egg",
-      "source": "curated",
-      "times_tried": 5,
-      "first_tried_local": "2026-05-04T13:27:22.296000-07:00",
-      "last_tried_local": "2026-06-22T12:12:28-07:00",
-      "reactions": [
-        "LOVED",
-        "MEH"
-      ]
-    },
     {
       "name": "chicken",
       "source": "curated",
@@ -36,6 +14,17 @@
       "last_tried_local": "2026-09-15T12:19:04.088000-07:00",
       "reactions": [
         "LOVED"
+      ]
+    },
+    {
+      "name": "pork",
+      "source": "curated",
+      "times_tried": 24,
+      "first_tried_local": "2026-05-06T14:38:42-07:00",
+      "last_tried_local": "2026-09-17T15:15:13-07:00",
+      "reactions": [
+        "LOVED",
+        "MEH"
       ]
     },
     {
@@ -107,6 +96,17 @@
       "times_tried": 2,
       "first_tried_local": "2026-05-15T10:30:44-07:00",
       "last_tried_local": "2026-07-09T12:13:02-07:00",
+      "reactions": [
+        "LOVED",
+        "MEH"
+      ]
+    },
+    {
+      "name": "scrambled egg",
+      "source": "curated",
+      "times_tried": 4,
+      "first_tried_local": "2026-05-15T10:30:44-07:00",
+      "last_tried_local": "2026-06-22T12:12:28-07:00",
       "reactions": [
         "LOVED",
         "MEH"
