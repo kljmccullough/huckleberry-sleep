@@ -1,21 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-31T16:53:12+00:00",
+  "fetched_at_utc": "2026-12-31T20:32:22+00:00",
   "timezone": "America/Los_Angeles",
   "child": {
     "birthdate": "2025-07-31",
     "age_days": 518
   },
   "foods_tried": [
-    {
-      "name": "chicken",
-      "source": "curated",
-      "times_tried": 35,
-      "first_tried_local": "2026-05-05T11:44:33-07:00",
-      "last_tried_local": "2026-09-15T12:19:04.088000-07:00",
-      "reactions": [
-        "LOVED"
-      ]
-    },
     {
       "name": "pork",
       "source": "curated",
@@ -25,6 +15,16 @@
       "reactions": [
         "LOVED",
         "MEH"
+      ]
+    },
+    {
+      "name": "chicken",
+      "source": "curated",
+      "times_tried": 34,
+      "first_tried_local": "2026-05-07T11:30:59-07:00",
+      "last_tried_local": "2026-09-15T12:19:04.088000-07:00",
+      "reactions": [
+        "LOVED"
       ]
     },
     {
